@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <h1>FitZone Gym</h1>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#plans">Plans</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Home -->
+<section id="home" class="home">
+    <h2>Build Your Dream Body</h2>
+    <p>Join the best gym in your city</p>
+    <button onclick="joinNow()">Join Now</button>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>We provide best fitness training, modern equipment and expert trainers.</p>
+</section>
+
+<!-- Services -->
+<section id="services">
+    <h2>Our Services</h2>
+    <ul>
+        <li>Personal Training</li>
+        <li>Cardio Classes</li>
+        <li>Weight Lifting</li>
+        <li>Yoga & Zumba</li>
+    </ul>
+</section>
+
+<!-- Plans -->
+<section id="plans">
+    <h2>Membership Plans</h2>
+    <div class="plan">
+        <h3>Basic</h3>
+        <p>₹999/month</p>
+    </div>
+    <div class="plan">
+        <h3>Standard</h3>
+        <p>₹1999/month</p>
+    </div>
+    <div class="plan">
+        <h3>Premium</h3>
+        <p>₹2999/month</p>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return submitForm()">
+        <input type="text" placeholder="Your Name" required><br>
+        <input type="email" placeholder="Your Email" required><br>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 FitZone Gym</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
